@@ -13,8 +13,8 @@ monocular-rpod/
 │   │   ├── images/              # rendered training images
 │   │   ├── train.json           # filename → pose (translation + quaternion) labels
 │   │   └── validation.json
-│   ├── lightbox/                # real photos, diffuse lighting (not yet used)
-│   ├── sunlamp/                 # real photos, harsh direct lighting (not yet used)
+│   ├── lightbox/                # real photos, diffuse lighting (used for testing)
+│   ├── sunlamp/                 # real photos, harsh direct lighting (used for testing)
 │   └── camera.json              # camera intrinsics + distortion coefficients
 ├── kptsmap/                     # precomputed per-image .npz keypoint files
 └── checkpoints/                 # saved model weights (created by train.py)
